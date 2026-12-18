@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-API_URL = os.getenv("API_URL", "http://localhost:8000/v1/readings")
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/v1/readings")
 MAX_TRIES = int(os.getenv("MAX_TRIES", 6))
 BASE_DELAY = float(os.getenv("BASE_DELAY", 1))
 TIMEOUT = 10
@@ -28,7 +28,3 @@ def setup_logging():
             logging.StreamHandler(),
         ],
     )
-
-    API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/v1/readings")
-
-    API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/v1/readings")
